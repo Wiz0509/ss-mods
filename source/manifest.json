@@ -1,0 +1,28 @@
+{
+ "v": 2,
+ "archive": "source",
+ "encrypted_at": "2026-12-31T06:22:23Z",
+ "salt": "f3888eacc2b4e396269d8e3ee554e971f21a9af731d559cc8281ccdb7ebc30ad",
+ "parts": [
+  {
+   "name": "part-00.bin",
+   "bytes": 47185976,
+   "sha256": "7b84a8e56ae36285e50ee64e3d7c2c4a4971a34a387a613ef4ea3d6e75ac6f9a"
+  },
+  {
+   "name": "part-01.bin",
+   "bytes": 47185976,
+   "sha256": "61695c74170674d16ef9b837a1d9e4882a04d0e424ffa465cc41e435bc2efc24"
+  },
+  {
+   "name": "part-02.bin",
+   "bytes": 47185976,
+   "sha256": "19bac06baf7809e79b21dfa79122ab207a9ee7a8afeb0e36eaf6fa96a331901f"
+  },
+  {
+   "name": "part-03.bin",
+   "bytes": 29369450,
+   "sha256": "a73e988815294e4dcbf212aef33a5a1279484aa356f228c469709bde42024b84"
+  }
+ ]
+}
