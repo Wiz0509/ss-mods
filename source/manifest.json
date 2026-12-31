@@ -1,0 +1,17 @@
+{
+ "archive": "source",
+ "format": 1,
+ "cipher": "SHAKE256-CTR + HMAC-SHA256 (per part nonce)",
+ "compression": "gzip",
+ "chunk_bytes": 47185920,
+ "total_files": 108,
+ "total_plain_bytes": 29439249,
+ "tar_bytes": 20162326,
+ "parts": [
+  {
+   "name": "part-00.bin",
+   "bytes": 20162382,
+   "sha256": "c7c84d5f1183d488f07edd4fb23d5e459cfa934bf92ed2020e086873bb8f28d2"
+  }
+ ]
+}
